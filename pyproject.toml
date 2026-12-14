@@ -1,0 +1,34 @@
+[project]
+name = "complianceqapipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Prakharjain1211", email = "prakharjain1211@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "azure-identity",
+    "azure-monitor-opentelemetry",
+    "azure-search-documents",
+    "azure-storage-blob",
+    "fastapi",
+    "firecrawl-py",
+    "langchain",
+    "langchain-community",
+    "langchain-openai",
+    "langgraph",
+    "langsmith>=0.16.12",
+    "opentelemetry-instrumentation-fastapi>=0.66b3",
+    "pandas",
+    "psycopg2-binary",
+    "pydantic",
+    "pypdf",
+    "python-dotenv",
+    "redis",
+    "requests",
+    "sqlalchemy",
+    "streamlit",
+    "uvicorn",
+    "yt-dlp",
+]
